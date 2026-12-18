@@ -1,0 +1,17 @@
+{
+  "name": "dvo-linux-systemd-server-ops",
+  "displayName": "Linux Server Administration, Systemd Services, and Log Rotation (Quản trị máy chủ Linux, Systemd Service và xoay vòng Log)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-linux-systemd-server-ops",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Linux Server Administration, Systemd Services, and Log Rotation | Quản trị máy chủ Linux, Systemd Service và xoay vòng Log - Cấu hình systemd service unit tăng cường bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-linux-systemd-server-ops (Quản trị máy chủ Linux, Systemd Service và xoay vòng Log) to my current task",
+    "Validate inputs and checklist for dvo-linux-systemd-server-ops"
+  ]
+}
